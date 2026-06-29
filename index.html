@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Conri Coding Smile Studio | Premium Cosmetic Dentistry</title>
+<meta name="description" content="Bespoke cosmetic dentistry for a discerning clientele. VIP concierge consultations, transformative smile design, uncompromising privacy." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="demo-notice" role="note">
+  <p><strong>Demo Template</strong> — This page is a fictional design concept for Conri Coding and does not represent a real, operating business.</p>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand">Conri Coding</a>
+    <nav aria-label="Primary navigation" class="primary-nav">
+      <ul>
+        <li><a href="#showcase">Transformations</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#concierge">VIP Concierge</a></li>
+        <li><a href="#consultation" class="nav-cta">Book Consultation</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+    <ul>
+      <li><a href="#showcase">Transformations</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#concierge">VIP Concierge</a></li>
+      <li><a href="#consultation" class="nav-cta">Book Consultation</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Private Smile Atelier</p>
+        <h1 id="hero-heading">Artistry in Every<br />Smile We Design</h1>
+        <p class="hero-lede">An uncompromising approach to cosmetic dentistry, crafted exclusively for clients who expect discretion, precision, and timeless results.</p>
+        <div class="hero-actions">
+          <a href="#consultation" class="btn btn-primary">Request a Virtual Consultation</a>
+          <a href="#showcase" class="btn btn-ghost">View Transformations</a>
+        </div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Elegant abstract illustration symbolizing a refined, confident smile">
+        <svg class="hero-illustration" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="200" cy="200" r="150" fill="none" stroke="rgba(232,207,149,0.25)" stroke-width="1" />
+          <circle cx="200" cy="200" r="110" fill="none" stroke="rgba(232,207,149,0.18)" stroke-width="1" />
+          <path d="M120 210 Q140 260 200 260 Q260 260 280 210" fill="none" stroke="#d9b96a" stroke-width="3" stroke-linecap="round" />
+          <path d="M130 200 L130 175 Q130 160 145 160 Q160 160 160 175 L160 195" fill="none" stroke="#f4f1e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M170 195 L170 170 Q170 155 185 155 Q200 155 200 170 L200 195" fill="none" stroke="#f4f1e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M210 195 L210 170 Q210 155 225 155 Q240 155 240 170 L240 195" fill="none" stroke="#f4f1e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M250 195 L250 175 Q250 160 265 160 Q280 160 280 175 L280 200" fill="none" stroke="#f4f1e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="200" cy="120" r="4" fill="#d9b96a" />
+          <circle cx="280" cy="150" r="3" fill="#d9b96a" />
+          <circle cx="120" cy="150" r="3" fill="#d9b96a" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="showcase" class="showcase" aria-labelledby="showcase-heading">
+    <div class="container">
+      <p class="eyebrow">Real Results</p>
+      <h2 id="showcase-heading">Before &amp; After</h2>
+      <p class="section-lede">Drag the divider or use the arrow keys to explore an authentic transformation.</p>
+    </div>
+
+    <div class="showcase-stage">
+      <div
+        class="ba-slider"
+        id="baSlider"
+        role="slider"
+        tabindex="0"
+        aria-orientation="horizontal"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="50"
+        aria-label="Before and after comparison slider. Use left and right arrow keys to adjust."
+      >
+        <canvas id="baCanvas" aria-hidden="true"></canvas>
+        <div class="ba-handle" id="baHandle">
+          <span class="ba-handle-grip" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M8 6L4 12L8 18" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M16 6L20 12L16 18" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+        <span class="ba-label ba-label-before">Before</span>
+        <span class="ba-label ba-label-after">After</span>
+      </div>
+      <p class="ba-fallback">
+        Visual comparison: the before image shows uneven, discolored teeth with visible gaps; the after image shows a brightened, symmetrical, naturally contoured smile achieved through porcelain veneers and gum contouring.
+      </p>
+    </div>
+  </section>
+
+  <section id="experience" class="bento" aria-labelledby="bento-heading">
+    <div class="container">
+      <p class="eyebrow">The Conri Coding Standard</p>
+      <h2 id="bento-heading">An Experience Designed Around You</h2>
+    </div>
+    <div class="container bento-grid">
+      <article class="bento-card bento-card-large">
+        <span class="bento-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 3l2.2 4.5L19 8.3l-3.5 3.2.8 4.8L12 14l-4.3 2.3.8-4.8L5 8.3l4.8-.8L12 3z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <h3>Bespoke Smile Design</h3>
+        <p>Every case begins with a digital smile simulation, tailored to facial structure, skin tone, and personal aesthetic goals.</p>
+      </article>
+      <article class="bento-card">
+        <span class="bento-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="5" y="11" width="14" height="9" rx="2" stroke-linejoin="round" />
+            <path d="M8 11V7a4 4 0 0 1 8 0v4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <h3>Absolute Discretion</h3>
+        <p>Private entrances, NDA-backed staff, and dedicated suites for clients who require complete confidentiality.</p>
+      </article>
+      <article class="bento-card">
+        <span class="bento-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 4c-3 0-5.5 2.2-5.5 5.5 0 3 1.8 4.3 2.2 6.8.3 1.8.9 2.7 1.6 2.7s1-1.1 1.1-2.2c.1-.9.2-1.4.6-1.4s.5.5.6 1.4c.1 1.1.4 2.2 1.1 2.2s1.3-.9 1.6-2.7c.4-2.5 2.2-3.8 2.2-6.8C17.5 6.2 15 4 12 4z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <h3>Master Ceramists</h3>
+        <p>Veneers and restorations are hand-finished by master ceramists trained in Milan and New York.</p>
+      </article>
+      <article class="bento-card">
+        <span class="bento-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="8.5" />
+            <path d="M12 7.5V12l3.2 2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <h3>Same-Week Results</h3>
+        <p>Our in-house lab enables select smile transformations to be completed within a single week.</p>
+      </article>
+      <article class="bento-card bento-card-wide">
+        <span class="bento-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="8.5" />
+            <path d="M3.5 12h17M12 3.5c2.2 2.2 3.3 5.2 3.3 8.5s-1.1 6.3-3.3 8.5c-2.2-2.2-3.3-5.2-3.3-8.5S9.8 5.7 12 3.5z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <h3>Global Concierge</h3>
+        <p>Private aviation coordination, luxury accommodation partnerships, and multilingual care teams for international clients.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="concierge" class="concierge" aria-labelledby="concierge-heading">
+    <div class="container concierge-grid">
+      <div class="concierge-intro">
+        <p class="eyebrow">VIP Concierge</p>
+        <h2 id="concierge-heading">Begin Your Private Consultation</h2>
+        <p class="section-lede">Share a few details and our concierge team will respond within twenty-four hours with a tailored treatment outline.</p>
+        <ol class="concierge-steps-preview" aria-hidden="true">
+          <li data-step-preview="1">Your Profile</li>
+          <li data-step-preview="2">Your Goals</li>
+          <li data-step-preview="3">Preferred Care</li>
+          <li data-step-preview="4">Confirmation</li>
+        </ol>
+      </div>
+
+      <div class="concierge-form-wrap">
+        <div class="form-progress" aria-hidden="true">
+          <div class="form-progress-track">
+            <div class="form-progress-fill" id="progressFill"></div>
+          </div>
+          <span class="form-progress-label" id="progressLabel">Step 1 of 4</span>
+        </div>
+
+        <div aria-live="polite" class="visually-hidden" id="stepAnnouncer"></div>
+
+        <form id="conciergeForm" novalidate>
+
+          <fieldset class="form-step is-active" data-step="1" aria-hidden="false">
+            <legend>Your Profile</legend>
+            <div class="field">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required />
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="2" aria-hidden="true">
+            <legend>Your Goals</legend>
+            <div class="field">
+              <label for="goal">Primary Goal</label>
+              <select id="goal" name="goal" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="veneers">Porcelain Veneers</option>
+                <option value="whitening">Smile Whitening</option>
+                <option value="alignment">Alignment &amp; Contouring</option>
+                <option value="full-redesign">Full Smile Redesign</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="goalNotes">Additional Notes</label>
+              <textarea id="goalNotes" name="goalNotes" rows="4"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="3" aria-hidden="true">
+            <legend>Preferred Care</legend>
+            <div class="field">
+              <label for="location">Preferred Studio Location</label>
+              <select id="location" name="location" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="new-york">New York</option>
+                <option value="los-angeles">Los Angeles</option>
+                <option value="london">London</option>
+                <option value="dubai">Dubai</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="timeline">Preferred Timeline</label>
+              <select id="timeline" name="timeline" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="asap">As soon as possible</option>
+                <option value="1-3-months">1–3 months</option>
+                <option value="flexible">Flexible</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="4" aria-hidden="true">
+            <legend>Confirmation</legend>
+            <p class="confirmation-summary" id="confirmationSummary"></p>
+            <div class="field field-checkbox">
+              <input type="checkbox" id="ndaConsent" name="ndaConsent" required />
+              <label for="ndaConsent">I agree to receive communication under Conri Coding's confidentiality terms.</label>
+            </div>
+          </fieldset>
+
+          <div class="form-nav">
+            <button type="button" class="btn btn-ghost" id="prevStepBtn" disabled>Back</button>
+            <button type="button" class="btn btn-primary" id="nextStepBtn">Continue</button>
+            <button type="submit" class="btn btn-primary" id="submitFormBtn" hidden>Submit Request</button>
+          </div>
+        </form>
+
+        <div class="form-success" id="formSuccess" hidden role="status">
+          <h3>Request Received</h3>
+          <p>Thank you. A member of our concierge team will reach out within twenty-four hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="consultation" class="consultation-cta" aria-labelledby="consultation-heading">
+    <div class="container consultation-inner">
+      <h2 id="consultation-heading">Your Transformation Begins With a Conversation</h2>
+      <p>Schedule a complimentary virtual consultation with our lead cosmetic dentist from anywhere in the world.</p>
+      <a href="#concierge" class="btn btn-primary btn-large">Schedule Virtual Consultation</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; 2026 Conri Coding Smile Studio. All rights reserved.</p>
+    <ul class="footer-links">
+      <li><a href="#top">Privacy</a></li>
+      <li><a href="#top">Terms</a></li>
+      <li><a href="#top">Accessibility</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
