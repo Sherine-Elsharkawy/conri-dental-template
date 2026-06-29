@@ -37,7 +37,7 @@ Open `index.html` directly in a browser — no installation or build tools requi
 
 ## Tech Notes
 
-- Vanilla HTML/CSS/JavaScript, no dependencies
+- HTML/CSS/JavaScript, no dependencies
 - Before/After imagery is procedurally generated as placeholder canvases; swap in real photography via the `createPlaceholderImage` calls in `script.js`
 - No inline code comments by design standard — naming and structure are kept self-explanatory
 
